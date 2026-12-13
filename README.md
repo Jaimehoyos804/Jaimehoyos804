@@ -6,7 +6,7 @@
 
 ### 👨‍💻 Sobre mí
 
-🎓 Estudiante de Tecnología en Desarrollo de Software en la I.U. Pascual Bravo (Medellín).
+🎓 Estudiante de Ingenieria  de Software
 🏦 Trabajo en el sector bancario en automatización de tareas.
 🎯 Mi meta es crecer hacia **análisis de datos → ingeniería de datos → inteligencia artificial**.
 💡 Vengo del desarrollo back-end (Java, Spring Boot) y hoy enfoco mis proyectos en SQL, pipelines, BI y automatización con Python.
