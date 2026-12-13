@@ -1,64 +1,49 @@
-<h1 align="center">Hola 👋, soy Jaime Hoyos</h1>
-<h3 align="center">Apasionado por el desarrollo Back-End</h3>
+# Hola 👋, soy Jaime Hoyos
+
+### Datos, automatización y desarrollo de software
 
 ---
 
 ### 👨‍💻 Sobre mí
 
-🎯 Soy un desarrollador autodidacta con enfoque en el **Back-End**, constantemente aprendiendo y construyendo proyectos para mejorar mis habilidades.  
-💡 He trabajado en proyectos personales utilizando **Java**, **Python**, **SQL**, y frameworks como **Spring Boot**.  
-🚀 Estoy entusiasmado por iniciar mi carrera profesional y seguir creciendo colaborativamente en el mundo del desarrollo de software.
+🎓 Estudiante de Tecnología en Desarrollo de Software en la I.U. Pascual Bravo (Medellín).
+🏦 Trabajo en el sector bancario en automatización de tareas.
+🎯 Mi meta es crecer hacia **análisis de datos → ingeniería de datos → inteligencia artificial**.
+💡 Vengo del desarrollo back-end (Java, Spring Boot) y hoy enfoco mis proyectos en SQL, pipelines, BI y automatización con Python.
 
 ---
 
 ### 🛠️ Tecnologías y herramientas
 
-<p align="left">
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  </a>
-  <a href="https://spring.io/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="Spring Boot" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/>
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="40" height="40"/>
-  </a>
-  <a href="https://www.postman.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" height="40"/>
-  </a>
-</p>
+[![Python](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)](https://www.python.org) [![PostgreSQL](https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg)](https://www.postgresql.org/) [![MySQL](https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg)](https://www.mysql.com/) [![SQL Server](https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg)](https://www.microsoft.com/sql-server) [![Docker](https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg)](https://www.docker.com/) [![Grafana](https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg)](https://grafana.com/) [![Java](https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg)](https://www.java.com) [![MongoDB](https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg)](https://www.mongodb.com/)
+
+- **Datos:** SQL (PostgreSQL, MySQL, SQL Server), Power BI, Grafana, ETL
+- **Programación:** Python, Java, Spring Boot
+- **Automatización:** web scraping, RPA, Selenium
+- **Otros:** Docker, Kubernetes, Postman, Git
 
 ---
 
-### 💬 Pregúntame sobre
+### 🚀 Proyectos destacados
 
-- **MySQL**
-- **Java**
-- **Python**
-- **Spring Boot**
+- **SolarBI-Orquestado:** BI y orquestación con Docker y Kubernetes.
+- **iPhone Price Tracker Colombia:** bot de scraping que compara precios y envía alertas por correo.
+- **BD_red_social:** diseño de base de datos relacional en PostgreSQL.
+
+---
+
+### 🌱 Ahora estoy aprendiendo
+
+- Pipelines ETL con Python y PostgreSQL
+- Modelado dimensional
+- Fundamentos de machine learning
 
 ---
 
 ### 📫 Contáctame
 
-- ✉️ **jaimehoyos804@gmail.com**
-
-<p align="left">
-  <a href="https://twitter.com/jaimehoyos804" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40" />
-  </a>
-  <a href="https://linkedin.com/in/jaimehoyos804" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-</p>
-
----
+- ✉️ [jaimehoyos804@gmail.com](mailto:jaimehoyos804@gmail.com)
+- 💼 [LinkedIn](https://linkedin.com/in/jaimehoyos804)
 
 ### 📄 Experiencia
 
